@@ -364,49 +364,33 @@ Standard error response
 
 ![Home](docs/01-home.png)
 
----
-
 ## Swagger UI
 
 ![Swagger](docs/02-swagger.png)
-
----
 
 ## Meter List
 
 ![Meters](docs/03-meters-api.png)
 
----
-
 ## Meter Details
 
 ![Details](docs/04-meter-detail.png)
-
----
 
 ## Energy API
 
 ![Energy](docs/05-energy-api.png)
 
----
-
 ## Geo API
 
 ![Geo](docs/06-geo-api.png)
-
----
 
 ## Network Inspection
 
 ![Network](docs/07-network-inspection.png)
 
----
-
 ## Project Structure
 
 ![Structure](docs/08-project-structure.png)
-
----
 
 ## Running Server
 
