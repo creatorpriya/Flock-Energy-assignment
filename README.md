@@ -81,7 +81,7 @@ flock-energy-api/
 Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/flock-energy-api.git
+git clone https://github.com/creatorpriya/Flock-Energy-assignment
 
 cd flock-energy-api
 ```
