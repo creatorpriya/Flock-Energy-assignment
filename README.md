@@ -396,6 +396,7 @@ Standard error response
 
 ![Server](docs/09-terminal-running.png)
 
+
 # Author
 
 **Priya Kumari**
